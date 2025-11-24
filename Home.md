@@ -1,4 +1,4 @@
-Aquarium Bait - is the source of images for the [Aquarium](https://github.com/adobe/aquarium-fish/wiki/Aquarium) distributed resource management system. It provides a way to build images, upload them to artifact storage and use them to run static or dynamic environments to serve various workloads.
+Aquarium Bait - is the source of images for the [Aquarium](https://github.com/sparshev/aquarium-fish/wiki/Aquarium) distributed resource management system. It provides a way to build images, upload them to artifact storage and use them to run static or dynamic environments to serve various workloads.
 
 > CO: Bait - is what the Fish eats
 
